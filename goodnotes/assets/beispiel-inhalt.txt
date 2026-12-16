@@ -1,0 +1,75 @@
+# Aufgabe 1 – Investmentfonds (Timo Braun)
+## 1.1 a) Renten- und Aktienfonds (Risiko)
+- Rentenfonds: Anlage in festverzinslichen Wertpapieren (Anleihen) → geringere Kursschwankungen, geringeres Risiko, aber auch geringere Renditechancen
+- Aktienfonds: Anlage in Aktien → starke Kursschwankungen, höheres Risiko (Kursverluste möglich), dafür höhere Renditechancen
+## b) Drei Risikobereiche
+- Kursrisiko (Marktrisiko): Wertpapierkurse können fallen → Anteilswert und Rücknahmepreis sinken
+- Zinsänderungsrisiko: steigen die Marktzinsen, fallen die Kurse der Anleihen (v.a. bei Rentenfonds)
+- Währungsrisiko: bei Anlagen im Ausland können Wechselkursänderungen den Wert mindern (z.B. DKX-SPEZIAL)
+## c) Sharpe-Ratio
+- Sharpe-Ratio = Rendite im Verhältnis zum eingegangenen Risiko → je höher, desto besser die Performance
+- DKX-SPEZIAL (Sharpe-Ratio 5) schneidet besser ab als DKX-AKT (3), weil je Risikoeinheit mehr Rendite erzielt wird
+## 1.2 a) Staatliche Förderung
+- Ja: Arbeitnehmer-Sparzulage (Vermögensbildungsgesetz), wenn Herr Braun die Anlage als vermögenswirksame Leistung (VL) erbringt
+- Förderfähig sind Aktienfonds (und Mischfonds mit mind. 60% Aktienanteil), Rentenfonds nicht
+- Einkommensgrenze: zu versteuerndes Einkommen bis 40.000 EUR (Verheiratete 80.000 EUR) → bei 37.000 EUR brutto eingehalten
+## b) Maximale Förderung
+- Förderfähiger Höchstbetrag: 400 EUR pro Jahr (Aktienfonds allein: 100 EUR × 12 = 1.200 EUR, also mehr als genug)
+- Sparzulage 9%: 400 EUR × 9% = 36 EUR pro Jahr (Höchstförderung)
+## 1.3 Besteuerung der Fondserträge
+- Fondserträge sind Kapitalerträge: Ausschüttungen, bei thesaurierenden Fonds die Vorabpauschale, und Gewinne beim Verkauf der Anteile
+- Abgeltungsteuer 25% + Solidaritätszuschlag 5,5% auf die Steuer + ggf. Kirchensteuer; die Bank führt die Steuer direkt ab
+- Sparer-Pauschbetrag: 1.000 EUR (Verheiratete 2.000 EUR) bleiben mit Freistellungsauftrag steuerfrei
+- Teilfreistellung: bei Aktienfonds 30%, bei Mischfonds 15% der Erträge steuerfrei (Rentenfonds 0%)
+# Aufgabe 2 – Investmentzertifikate
+## a) Hans Schulz (je Quartal 25 Stück)
+- Stückzahl: 4 × 25 = 100 Stück
+- Aufgebracht: 25 × (71,50 + 77,10 + 85,10 + 90,90) EUR = 25 × 324,60 EUR = 8.115,00 EUR
+- Durchschnittserwerbspreis: 8.115,00 EUR : 100 Stück = 81,15 EUR
+## Tim Holzer (je Quartal 2.000 EUR)
+- Stück: 2.000 : 71,50 = 27,972; 2.000 : 77,10 = 25,940; 2.000 : 85,10 = 23,502; 2.000 : 90,90 = 22,002
+- Summe: 99,416 Stück (Einsatz 4 × 2.000 = 8.000 EUR)
+- Durchschnittserwerbspreis: 8.000 EUR : 99,416 Stück = 80,47 EUR
+## b) Begründung des Unterschieds
+- Cost-Average-Effekt (Durchschnittskosteneffekt): Holzer investiert immer den gleichen Betrag → bei niedrigen Kursen kauft er mehr, bei hohen Kursen weniger Anteile
+- Schulz kauft immer gleich viele Stück, also auch bei hohen Kursen die volle Stückzahl → höherer Durchschnittspreis
+- Ergebnis: Holzers Durchschnittspreis (80,47 EUR) ist niedriger als der von Schulz (81,15 EUR)
+# Altersvorsorge – Arbeitsaufträge 1 bis 9
+## 1. Sozialversicherung und Individualversicherung
+- Sozialversicherung: Pflichtversicherung, Solidarprinzip, Beitrag nach Einkommen, Arbeitgeber und Arbeitnehmer teilen den Beitrag, Leistungen nach Gesetz, Umlageverfahren
+- Individualversicherung: freiwillig (Vertrag), Äquivalenzprinzip (Beitrag nach Risiko und Leistung), Beitrag allein vom Versicherten, Kapitaldeckungsverfahren
+## 2. Renten aus der Sozialversicherung (GRV)
+- Altersrente
+- Rente wegen verminderter Erwerbsfähigkeit (teilweise oder voll)
+- Hinterbliebenenrente (Witwen-/Witwerrente, Waisenrente)
+## 3. Rentenformel
+- Monatsrente = persönliche Entgeltpunkte × Rentenartfaktor × aktueller Rentenwert, also MR = PEP × RAF × AR
+- PEP: Jahresverdienst : Durchschnittsverdienst aller Versicherten (Durchschnittsverdiener = 1,0 Punkt pro Jahr)
+- RAF: Altersrente und volle Erwerbsminderung 1,0; teilweise Erwerbsminderung 0,5; große Witwenrente 0,55
+- AR: Wert eines Entgeltpunkts in EUR, wird jeweils zum 1.7. angepasst
+## 4. Steuerliche Behandlung der Renten
+- Nachgelagerte Besteuerung: Beiträge in der Ansparphase als Sonderausgaben absetzbar, Renten werden später besteuert
+- Alters-, Erwerbsminderungs- und Hinterbliebenenrenten: der Besteuerungsanteil richtet sich nach dem Jahr des Rentenbeginns (steigt bis 2058 auf 100%)
+- Der steuerfreie Teil wird als fester Freibetrag festgeschrieben; Besteuerung mit dem persönlichen Steuersatz, nur wenn das Einkommen über dem Grundfreibetrag liegt
+- Hinterbliebenenrente: Besteuerungsanteil wie beim Verstorbenen
+## 5. Probleme der gesetzlichen Rentenversicherung
+- Demografischer Wandel: weniger Geburten, immer mehr Rentner je 100 Beitragszahler
+- Steigende Lebenserwartung → längere Rentenbezugsdauer
+- Umlageverfahren (Generationenvertrag): Beitragssatz steigt, Rentenniveau sinkt, Zuschüsse vom Bund steigen
+- Arbeitslosigkeit, Teilzeit und Niedriglohn → weniger Beiträge
+## 6. Armut und Altersarmut
+- Armut: Mangel an Mitteln für Existenz und gesellschaftliche Teilhabe; absolute Armut = Existenzminimum nicht gedeckt; relative Armut = weniger als 60% des mittleren Einkommens (Median)
+- Altersarmut: niedriger Lohn, Teilzeit, Lücken im Erwerbsleben (Arbeitslosigkeit, Kindererziehung, Pflege) → wenig Entgeltpunkte, sinkendes Rentenniveau, keine private Vorsorge
+## 7. Versorgungslücke
+- Versorgungslücke = gewünschtes Nettoeinkommen im Alter (ca. 70 bis 80% des letzten Nettos) - Nettorente aus der GRV (- weitere Einkünfte)
+- Beispiel: letztes Netto 2.500 EUR, Bedarf 80% = 2.000 EUR, Nettorente 1.300 EUR → Lücke 700 EUR monatlich
+## 8. Erste Schicht (Basisversorgung)
+- Beispiele: gesetzliche Rentenversicherung, berufsständische Versorgung, landwirtschaftliche Alterskassen, Basisrente (Rürup)
+- Beiträge staatlich gefördert (Sonderausgabenabzug), nachgelagerte Besteuerung
+- Lebenslange Rente, frühestens ab 62 (Basisrente); nicht vererbbar, nicht beleihbar, nicht übertragbar, nicht kapitalisierbar
+## 9. Argumente für private Altersvorsorge
+- Rentenniveau sinkt, die Versorgungslücke wächst; der gewohnte Lebensstandard soll gehalten werden
+- Staatliche Förderung (Zulagen, Steuervorteile, Arbeitgeberzuschuss bei bAV)
+- Früh beginnen: Zinseszinseffekt, schon kleine Beiträge reichen
+- Steigende Lebenserwartung und Inflation; Unabhängigkeit von Kindern und Sozialamt
+- Viele Produkte zur Auswahl (Riester, bAV, Fondssparplan, private Rente)
