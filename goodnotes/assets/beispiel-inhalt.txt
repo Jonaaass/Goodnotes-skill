@@ -73,3 +73,6 @@
 - Früh beginnen: Zinseszinseffekt, schon kleine Beiträge reichen
 - Steigende Lebenserwartung und Inflation; Unabhängigkeit von Kindern und Sozialamt
 - Viele Produkte zur Auswahl (Riester, bAV, Fondssparplan, private Rente)
+
+## Mathe-Markup (Seite B und neue Bögen nötig)
+f(x) = \bruch{x^2 + 1}{x - 1}, v_0 = 5 m/s, e^(-2x), \wurzel[3]{8} = 2, \vek{AB}

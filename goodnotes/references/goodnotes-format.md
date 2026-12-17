@@ -19,3 +19,9 @@ Einzelne Protobuf-Nachricht: `[5]` Seiten-ID, `[6]` wiederholt = erkanntes Wort:
 
 ## Mitschrift als Schriftquelle (Erfahrung)
 Wort → Striche → Buchstaben nach x-Überlappung gruppieren, nur Wörter, bei denen Gruppenzahl = Buchstabenzahl; pro Wort auf x-Höhe normieren; Ausreißer per Chamfer-Abstand zur Vorlage-Form filtern. Ergebnis: ~330 Wörter/1650 Zeichen aus einer langen Mitschrift, aber ineinanderlaufende Buchstaben werden oft falsch geschnitten (k, h, g, c besonders) und die Abstände wirken unruhig. Ziffern, viele Großbuchstaben und Satzzeichen fehlen. Nur als Ergänzung brauchbar.
+
+## Importiertes PDF-Blatt (Typ 6 + Typ 2), Vergleich mit der Karo-Vorlage
+- Typ 6 (Anhang): `[1]` Anhang-ID, `[6]{1: Anhang-ID, 2: Datei-ID (Pfad attachments/<Datei-ID>), 5: Dateigröße, 6: Dokument-ID, 12:{1,1}}`. `index.attachments.pb`-Eintrag `{1: Anhang-ID, 2: 'attachments/<Datei-ID>'}`; `search/<Anhang-ID>` = Text-Suchindex des PDFs (leer = `04 10 01 1a 00`).
+- Typ 2 (Seitenvorlage) eines importierten Blatts: `[1]` Vorlagen-ID, `[2]{1: Dokument-ID, 2: Vorlagen-ID, 4: Anhang-ID, 5: 1, 8:{1: Breite f32, 2: Höhe f32}, 11: Event-UUID, + Uhren}`. Keine Felder 6, 7, 9, 12(f64), 13, 18. Die Karo-Vorlage hat dagegen `9: '<UUID>_a4_1_2 - White'`, 6, 7, 12, 13, 18 und `4` = Datei-ID = Anhang-ID: daran erkennt Goodnotes die eingebaute Vorlage und ignoriert den Anhang.
+- IDs importierter Blätter sehen wie UUID-v5 aus (Anhang, Vorlage, Seite); es genügen frische gültige UUIDs. Das Typ-54-Seiten-Event zeigt per `[3]{1: Vorlagen-ID}` auf die Vorlage; Typ 105 `[3]` verweist auf den Anhang.
+- Im Skript `write_arbeitsblatt.py`: Seiten-/Notiz-IDs kommen aus `write_goodnotes_multi` (Zufallsstrom seed), Anhang-/Datei-IDs aus einem anderen Zufallsstrom (sonst Kollision).
