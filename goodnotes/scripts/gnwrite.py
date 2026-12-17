@@ -9,6 +9,7 @@ SCHEMA_STR=b'vuA(v)A(S(uu))A(S(uuuu))vA(f)\x00'
 CONST8=8360439705494331624
 
 def varint(n):
+    if n<128: return bytes((n,))      # Schnellweg: die meisten Werte sind klein
     out=bytearray()
     while True:
         b=n&0x7f; n>>=7

@@ -1,0 +1,220 @@
+{
+ "boxen": [
+  {
+   "seite": 1,
+   "rect": [
+    309,
+    171.3,
+    559,
+    332.6
+   ],
+   "punkte": [
+    [
+     "-",
+     "9 Strophen mit je 6 Versen (54 Verse)"
+    ],
+    [
+     "-",
+     "Reimschema aabccb (Schweifreim), liedhafter Rhythmus: Klagelied"
+    ],
+    [
+     "-",
+     "lyrisches Ich = ein Mädchen, Ich-Form („Mich Arme“, V. 5)"
+    ],
+    [
+     "-",
+     "Ausrufe (V. 3, 6, 36, 52) und rhetorische Frage (V. 39) zeigen starke Emotion"
+    ],
+    [
+     "-",
+     "refrainartige Wiederholung: V. 4 f. und V. 34 f. („fast immer“, „im Zimmer“)"
+    ]
+   ]
+  },
+  {
+   "seite": 1,
+   "rect": [
+    309,
+    333.1,
+    559,
+    494.1
+   ],
+   "punkte": [
+    [
+     "-",
+     "frei und mobil: „Wie frey gehn die Männer!“ (V. 6)"
+    ],
+    [
+     "-",
+     "reisen als Diener und Lehrer, „durchreisen die Männer die Welt“ (V. 10–12)"
+    ],
+    [
+     "-",
+     "erforschen Länder, treffen Gelehrte und Völker (V. 13–18)"
+    ],
+    [
+     "-",
+     "Arbeit und Abenteuer: klettern auf Höhen, fahren in Schächte (V. 25–30)"
+    ],
+    [
+     "-",
+     "frei sogar „Knabe und Knecht“ (V. 6): nur das Geschlecht zählt"
+    ]
+   ]
+  },
+  {
+   "seite": 1,
+   "rect": [
+    309,
+    494.6,
+    559,
+    641.2
+   ],
+   "punkte": [
+    [
+     "-",
+     "ans Haus gefesselt: „Es fesselt fast immer / Mich Arme ins Zimmer“ (V. 4 f.)"
+    ],
+    [
+     "-",
+     "einsam und traurig: „Ich traure fast immer“ (V. 34 f.)"
+    ],
+    [
+     "-",
+     "vom Schicksal bedrückt, machtlos (V. 8 f.)"
+    ],
+    [
+     "-",
+     "Wunsch, die Welt zu sehen: „O könnt es mir glücken“ (V. 40 f.)"
+    ],
+    [
+     "-",
+     "an Sittsamkeit und Ruf gebunden (V. 43–48)"
+    ]
+   ]
+  },
+  {
+   "seite": 1,
+   "rect": [
+    309,
+    641.7,
+    559,
+    803.0
+   ],
+   "punkte": [
+    [
+     "-",
+     "Freiheitsentzug nur wegen des Geschlechts: sie „verwünschet mein Geschlecht“ (V. 3)"
+    ],
+    [
+     "-",
+     "keine Bildung, Reisen und Berufe für Frauen (Strophe 2 und 3)"
+    ],
+    [
+     "-",
+     "Einsamkeit und Eingesperrtsein im Zimmer"
+    ],
+    [
+     "-",
+     "Ausbruch nur auf Kosten der Ehre: „Die Sittsamkeit hätt ich entweiht“ (V. 48)"
+    ],
+    [
+     "-",
+     "Hoffnungslosigkeit: Todeswunsch „Verlösche, mein Leben!“ (V. 52)"
+    ]
+   ]
+  },
+  {
+   "seite": 2,
+   "rect": [
+    30.5,
+    80.5,
+    565,
+    214.3
+   ],
+   "punkte": [
+    [
+     "",
+     "These: Frauen waren um 1800 auf Haus und Familie beschränkt."
+    ],
+    [
+     "",
+     "Beleg: „Es fesselt fast immer / Mich Arme ins Zimmer“ (V. 4 f.)"
+    ],
+    [
+     "",
+     "Interpretation: Das Verb „fesselt“ macht aus dem Zuhause ein Gefängnis. Die Rolle der Frau war das Private (Haushalt, Ehe, Kinder), der Mann bewegte sich in der Öffentlichkeit. Selbstbestimmt leben konnten Frauen so kaum."
+    ]
+   ]
+  },
+  {
+   "seite": 2,
+   "rect": [
+    30.5,
+    244.6,
+    565,
+    378.6
+   ],
+   "punkte": [
+    [
+     "",
+     "These: Nur Männer hatten Zugang zu Bildung, Beruf und Welterfahrung."
+    ],
+    [
+     "",
+     "Beleg: „Als Diener, als Lehrer“ (V. 10) „durchreisen die Männer die Welt“ (V. 12)"
+    ],
+    [
+     "",
+     "Interpretation: Männer konnten studieren, arbeiten und reisen, Frauen blieben von Universitäten und Berufen ausgeschlossen. Das Mädchen sieht diese Ungleichheit und leidet darunter, weil ihr Wissen und Erfahrung verwehrt bleiben."
+    ]
+   ]
+  },
+  {
+   "seite": 2,
+   "rect": [
+    30.5,
+    408.9,
+    565,
+    557.4
+   ],
+   "punkte": [
+    [
+     "",
+     "These: Gesellschaftliche Normen (Sittsamkeit, guter Ruf) hindern Frauen am Ausbruch."
+    ],
+    [
+     "",
+     "Beleg: „Im männlichen Kleid“ (V. 45) wäre sie frei, aber „Die Sittsamkeit hätt ich entweiht“ (V. 48)"
+    ],
+    [
+     "",
+     "Interpretation: Selbst die Verkleidung als Mann ist keine Lösung, denn sie würde Ehre und Tugend verlieren. Von Frauen wurde Anstand, Bescheidenheit und Unterordnung erwartet, Freiheit war an einen hohen Preis geknüpft („zu theuer“, V. 47)."
+    ]
+   ]
+  },
+  {
+   "seite": 2,
+   "rect": [
+    30.5,
+    587.7,
+    565,
+    721.5
+   ],
+   "punkte": [
+    [
+     "",
+     "These: Fehlende Selbstbestimmung führt zu Leid und Resignation."
+    ],
+    [
+     "",
+     "Beleg: „Ich traure fast immer / Im einsamen Zimmer“ (V. 34 f.) und „Verlösche, mein Leben!“ (V. 52)"
+    ],
+    [
+     "",
+     "Interpretation: Weil es keinen Ausweg gibt, bleibt am Ende nur der Todeswunsch. Das Gedicht zeigt, wie Frauen um 1800 ihre Lage nur im Schreiben beklagen konnten, die Aufklärung versprach Freiheit, galt aber vor allem für Männer."
+    ]
+   ]
+  }
+ ]
+}
